@@ -21,3 +21,101 @@ body {
 .pink {
     background: #FFB7B2;
 }
+
+h2 {
+    color: #3B3B3B;
+    font-family: "Monofett", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+p {
+    font-size: 16px;
+}
+
+.meta {
+    font-family: "Megrim", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+}
+
+.base-large {
+    font-size: 19px;
+}
+
+q {
+    font-size: 16px;
+}
+
+
+.libertinus-keyboard-regular {
+    font-family: "Libertinus Keyboard", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.logo-sm {
+    font-size: 26px;
+    font-family: "Megrim", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.logo-lrg {
+    font-family: "Monofett", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 89px;
+}
+
+.monofett-regular {
+    font-family: "Monofett", monospace;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.primNav a {
+    text-decoration: none;
+    color: darkslateblue;
+}
+
+.button {
+    font-family: "Monofett", monospace;
+    font-weight: 400;
+    font-style: normal;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 23px;
+    background-color: #A7ACC5;
+
+}
+
+.select {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 96px;
+}
+
+.title {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 32px;
+}
+
+.subheading {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.meta {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+}
