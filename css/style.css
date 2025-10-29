@@ -119,3 +119,33 @@ q {
     font-style: normal;
     font-size: 16px;
 }
+
+/* NORMALIZING RULES TO INCLUDE EVERY TIME */
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    min-height: 100vh;
+    margin: 0;
+}
+
+header {
+    padding: 20px 80px;
+}
+
+.wrapper {
+    padding: 80px;
+
+}
+
+.grid-half {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+/* END OF RULES */
+img {
+    max-width: 100%
+}

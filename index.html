@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width" />
     <title>Museum of Me</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"> </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -19,28 +20,56 @@
     <body>
         <header>
             <section class="pink">
-                <a href="index.html"><span class="logo-sm">Museum of</span>
-                    <span class="logo-lrg">ME</span></a>
-                <nav>
-                    <ul class="primNav">
-                        <a href="CurrentStatus.html">Current Status</a>
-                        <a href="Archive.html">Archive</a>
-                        <a href="Logs.html">Logs</a>
-                    </ul>
-                </nav>
+                <div class="wrapper">
+                    <a href="index.html"><span class="title">Museum of</span>
+                        <span class="select">ME</span></a>
+                    <nav>
+                        <ul class="primNav">
+                            <a href="CurrentStatus.html">Current Status</a>
+                            <a href="Archive.html">Archive</a>
+                            <a href="Logs.html">Logs</a>
+                        </ul>
+                    </nav>
+                </div>
             </section>
 
 
             <section class="orange">
+                <div class="wrapper">
+                    <article class="purple">
+                        <h2 class="title">Commonly Used Items</h2>
+                        <div class="grid-half">
+                            <div><model-viewer alt="mouse" src="images\mouse.glb" auto-rotate></model-viewer></div>
+                            <div>
+                                <p class="meta">mousey</p>
+                                <a href="#" class="button">button</a>
+                            </div>
+                        </div>
+                        <div class="grid-half">
+                            <div><model-viewer alt="whale" src="images\whale.glb" auto-rotate></model-viewer></div>
+                            <div>
+                                <p class="meta">mousey</p>
+                                <a href="#" class="button">button</a>
+                            </div>
+                        </div>
+                        <div class="grid-half">
+                            <div><model-viewer alt="keys" src="images\keys.glb" auto-rotate></model-viewer></div>
+                            <div>
+                                <p class="meta">mousey</p>
+                                <a href="#" class="button">button</a>
+                            </div>
+                        </div>
+                </div>
+                </article>
 
                 <article class="purple">
-                    <h2>Commonly Used Items</h2>
-                    <p class="meta">recorded on 09/23/26</p>
-                    <a href="#" class="button">button</a>
-                </article>
-                <article class="purple">
-                    <h2>Places I Explore</h2>
-                    <img src="images\places.png" alt="Map" />
+                    <div class="wrapper"></div>
+
+                    <h2 class="title">Places I Explore</h2>
+                    <iframe
+                        src="https://www.google.com/maps/d/u/0/embed?mid=1W9azPpkn9fvRwG1Tz0YCW5K9bHFmfvg&ehbc=2E312F"
+                        width="640" height="480"></iframe>
+                    </div>
                 </article>
             </section>
 
