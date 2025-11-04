@@ -27,9 +27,13 @@ h2 {
     font-family: "Monofett", monospace;
     font-weight: 400;
     font-style: normal;
+    text-align: center;
 }
 
 p {
+    display: block;
+    margin: 15px;
+    text-align: center;
     font-size: 16px;
 }
 
@@ -41,6 +45,9 @@ p {
 }
 
 .base-large {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-style: normal;
+    font-weight: 400;
     font-size: 19px;
 }
 
@@ -77,18 +84,43 @@ q {
 }
 
 .primNav a {
+    text-align: right;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 32px;
+    text-align: center;
     text-decoration: none;
     color: darkslateblue;
 }
 
 .button {
-    font-family: "Monofett", monospace;
+    font-family: "IBM Plex Mono", monospace;
     font-weight: 400;
     font-style: normal;
-    padding: 10px 20px;
+    font-size: 16px;
     display: inline-block;
+    text-decoration: none;
+    color: black;
+    background-color: #9ADBCF;
+    padding: 10px 20px;
     border-radius: 23px;
-    background-color: #A7ACC5;
+    transition: .5s;
+}
+
+.button:hover {
+
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    background-color: #FFB7B2;
+    padding: 10px 20px;
+    border-radius: 23px;
+    transition: .5s;
 
 }
 
@@ -97,6 +129,7 @@ q {
     font-weight: 400;
     font-style: normal;
     font-size: 96px;
+    text-align: center;
 }
 
 .title {
@@ -104,6 +137,7 @@ q {
     font-weight: 600;
     font-style: normal;
     font-size: 32px;
+    text-align: center;
 }
 
 .subheading {
@@ -140,12 +174,75 @@ header {
 
 }
 
-.grid-half {
+
+.grid {
     display: grid;
-    grid-template-columns: 50% 50%;
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: max-content;
+
+
 }
+
+.grid-audio {
+    display: block;
+    margin: 0 auto;
+    gap: 20px;
+    justify-content: center;
+}
+
+.grid-item {
+    display: block;
+    margin: 0 auto;
+    gap: 20px;
+    justify-content: center;
+}
+
+.grid-item p {
+    display: inline-block;
+    justify-content: right;
+    margin-top: -2%;
+    margin-left: -5%;
+    margin-bottom: 5%;
+    text-align: center;
+    width: 25%;
+}
+
+.grid-item model-viewer {
+    display: inline-block;
+    justify-content: center;
+}
+
+.model-grid {
+
+    display: grid;
+    margin-left: 19%;
+    grid-template-columns: max-content;
+    grid-template-rows: max-content;
+
+
+}
+
+.model-text {
+
+    float: left;
+    margin-top: -2%;
+    margin-left: -5%;
+    margin-bottom: 5%;
+    text-align: center;
+    width: 25%;
+
+}
+
 
 /* END OF RULES */
 img {
-    max-width: 100%
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+audio {
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
 }
